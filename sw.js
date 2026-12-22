@@ -1,5 +1,5 @@
 /* WorkDesk mobile service worker — generated cache version */
-const CACHE = 'workdesk-mobile-40cc0f20201f';
+const CACHE = 'workdesk-mobile-c9402d1f7bc4';
 const ASSETS = [
   './index.html',
   './app.js',
